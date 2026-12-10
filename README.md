@@ -5,6 +5,6 @@ Studio Comunicazione e media all'Università Cattolica di Milano (CIMO) e mi sto
 - 🗞️ **Founder di Spoiler**, news brand italiano per la Gen Z ([@spoiler_it](https://www.instagram.com/spoiler_it))
 - 🎬 **Motion graphics 2D/3D e creatività pubblicitarie**: i miei lavori sono su [@skeptvision](https://www.instagram.com/skeptvision)
 - 🛒 **Siti web ed e-commerce** su Shopify
-- 🧠 **Costruisco gli strumenti che mi servono**, come [Studio](https://github.com/GianNatzz/studio-app): una web app per studiare con AI, flashcard e ripetizione spaziata
+- 🧠 **Costruisco gli strumenti che mi servono**, come [Studio](https://github.com/GianvitoNatuzzi/studio-app): una web app per studiare con AI, flashcard e ripetizione spaziata
 
 📫 [LinkedIn](https://www.linkedin.com/in/gianvitonatuzzi) · [Instagram](https://www.instagram.com/skeptvision)
