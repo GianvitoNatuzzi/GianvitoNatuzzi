@@ -1,6 +1,6 @@
 ## Ciao, sono Gianvito 👋
 
-Studio Comunicazione e media all'Università Cattolica di Milano (CIMO) e mi sto laureando in Lettere moderne all'Università di Bari. Lavoro tra comunicazione, marketing e tecnologia.
+Studio marketing e comunicazione all'Università Cattolica di Milano e mi sto laureando in Lettere moderne all'Università di Bari. Lavoro tra comunicazione, marketing e tecnologia.
 
 - 🗞️ **Founder di Spoiler**, news brand italiano per la Gen Z ([@spoiler_it](https://www.instagram.com/spoiler_it))
 - 🎬 **Motion graphics 2D/3D e creatività pubblicitarie**: i miei lavori sono su [@skeptvision](https://www.instagram.com/skeptvision)
